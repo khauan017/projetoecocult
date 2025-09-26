@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCult - Sustainable Future</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EcoCult 🌱</h1>
+    <p><b>Inovação</b> na <b>Agricultura</b> para um futuro mais <b>Verde</b></p>
+</header>
+
+<nav>
+    <button onclick="showSection('produto')">Produto</button>
+    <button onclick="showSection('grafico')">Gráfico</button>
+    <button onclick="showSection('avaliacao')">Avaliação</button>
+    <button onclick="showSection('contato')">Contato</button>
+</nav>
+
+
+<section id="produto" class="active">
+    <h2>EcoCult</h2>
+    <p><b>EcoCult</b> é um produto sustentável projetado para 
+        melhorar o cuidado ambiental. Ajuda a reduzir o desperdício, otimizar o uso 
+        de recursos naturais e promover práticas ecológicas na vida cotidiana. Utilizando o EcoCult, 
+        as pessoas contribuem para um planeta mais saudável enquanto
+        desfruta de soluções eficientes para a sustentabilidade geral.</p>
+<img src="https://static.todamateria.com.br/upload/16/59/1659028475ic62e2c3fb7ca6a-og.jpg?class=ogImageWide" width="560" height="315">
+
+</section>
+
+
+<section id="grafico">
+    <h2>Estatística de Uso (Jan - Ago 2025)</h2>
+    <canvas id="ecoChart" width="400" height="200"></canvas>
+</section>
+
+
+<section id="avaliacao">
+    <h2>Avaliação</h2>
+    <div class="stars" id="stars">
+        <span onclick="rate(1)">★</span>
+        <span onclick="rate(2)">★</span>
+        <span onclick="rate(3)">★</span>
+        <span onclick="rate(4)">★</span>
+        <span onclick="rate(5)">★</span>
+    </div>
+    <p id="ratingText">Selecione acima:</p>
+
+    <textarea id="commentBox" rows="4" placeholder="Comente aqui..."></textarea>
+    <button onclick="submitFeedback()">Enviar</button>
+
+    <h3>Comentários:</h3>
+    <ul id="commentList"></ul>
+</section>
+
+<section id="contato">
+    <h2>Contatos</h2>
+    <p><b>Criadores:</b></p>
+    <ul>
+        <li>Khauan de Oliveira Proencio</li>
+        <li>Christopher de Oliveira Proencio</li>
+    </ul>
+    <p><b>Emails:</b> khauanproencio020506@gmail.com / badboychris44@gmail.com</p>
+    <p><b>Telefones:</b> (41) 99889-8272 / (41) 99648-3783</p>
+</section>
+
+<footer>
+    <p>© 2025 EcoCult</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
